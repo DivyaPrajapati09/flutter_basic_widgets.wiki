@@ -4,6 +4,9 @@ This repository will contain the code of all the flutter tutorials I post on [An
 
 I will link the post with the branch name so you can find it easy to go through the entire code.
 
+Branch Name: TextView
+Blog Post: [Text in Flutter](https://androworldblog.wordpress.com/2020/03/31/text-in-flutter/)
+
 Do let me know if you have any suggestions/questions.
 
 Happy Coding!!!
