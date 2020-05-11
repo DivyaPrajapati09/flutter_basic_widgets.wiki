@@ -10,6 +10,8 @@ TextView : [Text in Flutter](https://androworldblog.wordpress.com/2020/03/31/tex
 
 TextInput : [TextInput in flutter](https://androworldblog.wordpress.com/2020/04/12/textinput-in-flutter/)
 
+Row And Column : [Row and Column](https://github.com/DivyaPrajapati09/flutter_basic_widgets/tree/row_column_widget)
+
 Do let me know if you have any suggestions/questions.
 
 Happy Coding!!!
